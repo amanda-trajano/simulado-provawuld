@@ -14,4 +14,16 @@
 # ============================================================
 
 # Escreva sua resposta abaixo:
+def tabuada(numero):
+    for i in range(1, 11):
+        print(f"{numero} x {i} = {numero * i}")
+
+numero = int(input("Digite um número: "))
+tabuada(numero)
+
+Ex. de saída para o n 5:
+    5 x 1 = 5
+    5 x 2 = 10
+    ...
+    5 x 10 = 50
 
